@@ -1,8 +1,10 @@
 # Nodo de telemetría seguro: CoAP, API REST y AWS IoT Core
 
 **Internet de las Cosas · Tema 4**
-*Docente: Mtro. Saúl Isaí Soto Ortiz*
-*Equipo:*
+
+Docente: Mtro. Saúl Isaí Soto Ortiz
+
+Equipo:
 - Abraham Calva 
 - Luis Fernando Gonzaga Lopez
 - Dilan Emir Angeles Martinez
@@ -12,12 +14,6 @@
 7.º semestre, grupo A
 
 Este repositorio reúne la solución de los tres laboratorios del Tema 4, desarrollados como **la evolución de un mismo nodo ESP32**. La capa de sensores se mantiene en las tres fases; lo que cambia es cómo salen los datos del dispositivo:
-
-| Fase | Mecanismo | Carpeta | Estado |
-|---|---|---|---|
-| 1 | Telemetría ligera con **CoAP** (UDP, red local) | [`fase1-coap/`](fase1-coap/) | 🚧 Pendiente |
-| 2 | **API REST** generada por el ESP32 (HTTP + JSON + API key) | [`fase2-api-rest/`](fase2-api-rest/) | ✅ Retos 2 y 3 · 🚧 Reto 1 |
-| 3 | Telemetría segura en **AWS IoT Core** (MQTT + mTLS) | [`fase3-aws-iot/`](fase3-aws-iot/) | 📝 Documentada · 🚧 Evidencias y retos |
 
 ---
 
@@ -109,7 +105,6 @@ El mismo nodo (izquierda) entrega sus lecturas por tres caminos. En la Fase 2, e
    ```
 5. Cargar el sketch y abrir el Monitor Serie a **115200** baudios para leer la IP del nodo.
 
-> ⚠️ No subas a GitHub tu contraseña real de WiFi ni tus llaves de ThingSpeak o AWS. En este repositorio todas las credenciales están como texto de ejemplo.
 
 ### Python
 
