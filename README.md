@@ -1,8 +1,8 @@
 # Nodo de telemetría seguro: CoAP, API REST y AWS IoT Core
 
-**Internet de las Cosas · Tema 4 · ITIC · ITSOEH**
-Docente: Mtro. Saúl Isaí Soto Ortiz
-Equipo: 
+**Internet de las Cosas · Tema 4**
+*Docente: Mtro. Saúl Isaí Soto Ortiz*
+*Equipo:*
 - Abraham Calva 
 - Luis Fernando Gonzaga Lopez
 - Dilan Emir Angeles Martinez
